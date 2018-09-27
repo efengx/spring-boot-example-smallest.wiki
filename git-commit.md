@@ -25,3 +25,11 @@ git push origin 本地分支:远程分支
 ```text
 git merge master
 ```
+
+### 解决冲突
+```text
+# 查看冲突文件
+git status
+
+
+```
