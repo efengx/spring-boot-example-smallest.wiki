@@ -20,3 +20,8 @@ git add .
 git commit -m 'code commit'
 git push origin 本地分支:远程分支
 ```
+
+### 将当前分支合并到远程master分支
+```text
+git merge master
+```
